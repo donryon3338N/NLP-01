@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "title": "Energy Sector Update: Focus on Apple",
+        "summary": "Oil prices stabilized today as geopolitical tensions in the Middle East showed signs of easing. OPEC+ members are discussing production quotas for the next quarter to ensure market stability.",
+        "topic": "Energy Sector Update"
+    },
+    {
+        "id": 2,
+        "title": "Cryptocurrency Update: Focus on Microsoft",
+        "summary": "Bitcoin hit a new milestone today, crossing the $60,000 threshold for the first time in months. Microsoft's recent investment in blockchain technology has also boosted investor confidence.",
+        "topic": "Cryptocurrency Update"
+    },
+    {
+        "id": 3,
+        "title": "Energy Sector Update: Focus on Amazon",
+        "summary": "Oil prices stabilized today as geopolitical tensions in the Middle East showed signs of easing. OPEC+ members are discussing production quotas for the next quarter to ensure market stability.",
+        "topic": "Energy Sector Update"
+    },
+    {
+        "id": 4,
+        "title": "Energy Sector Update: Focus on Amazon",
+        "summary": "Oil prices stabilized today as geopolitical tensions in the Middle East showed signs of easing. OPEC+ members are discussing production quotas for the next quarter to ensure market stability.",
+        "topic": "Energy Sector Update"
+    },
+    {
+        "id": 5,
+        "title": "Cryptocurrency Update: Focus on Nvidia",
+        "summary": "Bitcoin hit a new milestone today, crossing the $60,000 threshold for the first time in months. Nvidia's recent investment in blockchain technology has also boosted investor confidence.",
+        "topic": "Cryptocurrency Update"
+    },
+    {
+        "id": 6,
+        "title": "Cryptocurrency Update: Focus on Nvidia",
+        "summary": "Bitcoin hit a new milestone today, crossing the $60,000 threshold for the first time in months. Nvidia's recent investment in blockchain technology has also boosted investor confidence.",
+        "topic": "Cryptocurrency Update"
+    },
+    {
+        "id": 7,
+        "title": "Energy Sector Update: Focus on Tesla",
+        "summary": "Oil prices stabilized today as geopolitical tensions in the Middle East showed signs of easing. OPEC+ members are discussing production quotas for the next quarter to ensure market stability.",
+        "topic": "Energy Sector Update"
+    },
+    {
+        "id": 8,
+        "title": "Tech Earnings Update: Focus on Apple",
+        "summary": "Apple's annual earnings report exceeded analyst forecasts, with a 20% increase in cloud revenue. CEO Satya Nadella highlighted the role of AI in driving growth across all business segments.",
+        "topic": "Tech Earnings Update"
+    },
+    {
+        "id": 9,
+        "title": "Tech Earnings Update: Focus on Google",
+        "summary": "Google's annual earnings report exceeded analyst forecasts, with a 20% increase in cloud revenue. CEO Satya Nadella highlighted the role of AI in driving growth across all business segments.",
+        "topic": "Tech Earnings Update"
+    },
+    {
+        "id": 10,
+        "title": "Stock Market Update: Focus on Apple",
+        "summary": "Wall Street saw a significant surge today as Apple reported better-than-expected quarterly results. The S&P 500 reached a new all-time high, driven by the tech sector's performance.",
+        "topic": "Stock Market Update"
+    }
+]
